@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Get First & Last Name</title>
+  <script>
+    function getNames(event) {
+      event.preventDefault(); 
+
+      const first = document.getElementById("firstName").value;
+      const last  = document.getElementById("lastName").value;
+
+      
+      console.log("First Name:", first);
+      console.log("Last Name :", last);
+
+    
+      document.getElementById("output").textContent =
+        "First Name: " + first + " | Last Name: " + last;
+    }
+  </script>
+</head>
+<body>
+  <form onsubmit="getNames(event)">
+    <label>First Name<br>
+      <input type="text" id="firstName" name="firstName">
+    </label><br><br>
+
+    <label>Last Name<br>
+      <input type="text" id="lastName" name="lastName">
+    </label><br><br>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <p id="output"></p>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    body{
+        background-color:orange;
+    }
+    @media only screen and (min-width:600px){
+        body{
+background-color:blue;
+        }
+    }
+    @media only screen and (max-width:200px){
+        body{
+            background-color:black;
+        }
+    }
+</style>
+<style>
+    div{
+        background-color:yellow;
+
+    }
+    @media only screen and (max-width:1000px){
+        body{
+            background-color:blue;
+        }
+        div{
+            border:2px solid red;
+            height:300px;
+            width:300px;
+            background-color:green;
+        }
+    }
+</style>
+
+
+
+</head>
+<body>
+    <h1>media Query</h1>
+    <div></div>
+    
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    body{
+        background-color:orange;
+    }
+    
+    
+    #one{display:flex;
+        background-color:rgb(127, 217, 255);
+        flex-direction: row;
+        justify-content:space-between;
+
+    }
+    @media only screen and(max-width:600px){
+        #one{
+            display:flex;
+            flex direction: column;
+        }
+    }
+
+    #one>div{
+        background-color:lightcoral;
+        border:1px solid black;
+        width:100px;
+        height:100px;
+        text-align:center;
+        margin:20px;
+        padding:40px;
+        
+
+    }
+    
+</style>
+
+
+
+</head>
+<body>
+    <hi>media query</hi>
+    <div id="one">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+    </div>
+</body>
+</html>

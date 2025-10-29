@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Image</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      background: #f2f2f2;
+    }
+    img {
+      width: 100%;
+      max-width: 600px;
+      height: auto;
+      display:none; /* hide by default */
+      margin-top: 20px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    }
+    /* Show image for large screens */
+    @media only screen and (min-width: 701px) {
+      #large {
+        display: inline;
+      }
+    }
+    /* Show image for small screens */
+    @media only screen and (max-width: 700px) {
+      #small {
+        display:inline;
+      }
+    }
+  </style>
+</head>
+<body>
+  
+
+  <!-- Image for large screens -->
+  <img id="large" src="C:\Users\lenovo\Downloads\god-of-war-kratos-artwork-x67cvbpyvts4ixh1.jpg" alt="Large screen image">
+
+  <!-- Image for small screens -->
+  <img id="small" src="C:\Users\lenovo\Downloads\god-of-war-angry-kratos-r9b8ijyeap79zcw2.jpg" alt="Small screen image">
+
+</body>
+</html>
